@@ -1,6 +1,11 @@
 terraform {
   required_version = ">= 1.5.0"
 
+  # bucket, key and region are passed with -backend-config
+  backend "s3" {
+    encrypt = true
+  }
+
   required_providers {
     pagerduty = {
       source  = "PagerDuty/pagerduty"

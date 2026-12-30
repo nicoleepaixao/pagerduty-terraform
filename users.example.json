@@ -1,0 +1,5 @@
+[
+  {"key": "eng-1", "name": "First Engineer", "email": "eng1@example.com", "phone": {"country_code": 55, "number": "11900000001"}},
+  {"key": "eng-2", "name": "Second Engineer", "email": "eng2@example.com", "phone": {"country_code": 55, "number": "11900000002"}},
+  {"key": "lead", "name": "Team Lead", "email": "lead@example.com", "manager": true, "phone": {"country_code": 55, "number": "11900000003"}}
+]
